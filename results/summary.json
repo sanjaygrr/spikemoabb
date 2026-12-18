@@ -1,0 +1,57 @@
+{
+  "dataset": "BNCI2014_001",
+  "paradigm": "LeftRightImagery 8-32 Hz, resample 64 Hz",
+  "evaluation": "WithinSessionEvaluation (5-fold, AUC)",
+  "subjects": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7,
+    8,
+    9
+  ],
+  "scores": [
+    {
+      "pipeline": "CSP+LDA",
+      "mean": 0.8370000123977661,
+      "std": 0.16099999845027924,
+      "count": 18,
+      "time_s_mean": 0.029999999329447746
+    },
+    {
+      "pipeline": "CSP+LIF (SNN)",
+      "mean": 0.8360000252723694,
+      "std": 0.15299999713897705,
+      "count": 18,
+      "time_s_mean": 0.029999999329447746
+    },
+    {
+      "pipeline": "LIF end-to-end (SNN)",
+      "mean": 0.7490000128746033,
+      "std": 0.18700000643730164,
+      "count": 18,
+      "time_s_mean": 13.670000076293945
+    }
+  ],
+  "activity": [
+    {
+      "pipeline": "CSP+LIF (SNN)",
+      "spikes_per_trial": 231.1,
+      "firing_rate": 0.1,
+      "spatial_macs_per_trial": 45056.0,
+      "readout_synops_per_trial": 462.2
+    },
+    {
+      "pipeline": "LIF end-to-end (SNN)",
+      "spikes_per_trial": 350.1,
+      "firing_rate": 0.1,
+      "spatial_macs_per_trial": 90112.0,
+      "readout_synops_per_trial": 700.2
+    }
+  ],
+  "wall_time_s": 2542.3,
+  "moabb_version": "1.7.2"
+}

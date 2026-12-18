@@ -1,0 +1,24 @@
+[project]
+name = "spikemoabb"
+version = "0.1.0"
+description = "Spiking neural network pipelines for MOABB EEG/BCI benchmarks"
+readme = "README.md"
+requires-python = ">=3.10"
+license = { text = "BSD-3-Clause" }
+dependencies = [
+    "moabb>=1.7",
+    "mne>=1.13",
+    "scikit-learn>=1.6",
+    "torch>=2.4,<2.16",  # norse uses torch.jit.script, removed in torch 2.16
+    "norse @ git+https://github.com/norse/norse.git",
+]
+
+[project.optional-dependencies]
+dev = ["pytest", "matplotlib", "pandas"]
+
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools]
+packages = ["spikemoabb"]
