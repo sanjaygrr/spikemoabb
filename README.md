@@ -32,9 +32,23 @@ PhysionetMI, left vs right hand motor imagery, 109 subjects, 1 session of about 
 
 - **CSP+LIF is worse here.** The interval excludes zero (Wilcoxon p = 0.008). LDA wins in 60 subjects, LIF in 42, and 7 tie.
 - **The gap is wider where there is something to decode:** −0.056 in the 54 subjects where CSP+LDA passes 0.6. That group is picked using one of the two scores, which favours LDA, so take it as a description only.
-- **Why is not known yet.** PhysionetMI has fewer trials per person (45 against 144 per session) and more channels (64 against 22). This run does not separate the two.
-
 Scores are in `results_physionet/`.
+
+### Why does it lose? Few trials is the best lead so far
+
+PhysionetMI has fewer trials per session (about 45 against 144) and more channels (64 against 22). [`why_the_gap.py`](why_the_gap.py) changes one at a time, inside each dataset ([protocol](docs/protocol-why-the-gap.md), written first).
+
+| Condition | CSP+LDA | CSP+LIF | LIF − LDA |
+|---|---|---|---|
+| BNCI2014_001, 144 trials | 0.837 | 0.836 | −0.001 |
+| BNCI2014_001, cut to 45 trials | 0.784 | 0.769 | −0.015 |
+| PhysionetMI, 64 channels | 0.647 | 0.620 | −0.027 |
+| PhysionetMI, the 22 channels of BNCI2014_001 | 0.647 | 0.634 | −0.013 |
+| PhysionetMI, 22 random channels | 0.648 | 0.622 | −0.025 |
+
+- **Fewer trials open the gap:** −0.014 (95% CI −0.025 to −0.004). This rests on 9 people, with the gap widening in 6 of them. An exact sign-flip test, added after seeing the result, gives p = 0.051, so treat it as suggestive.
+- **Channels: not shown.** Keeping only the motor channels changes the gap by +0.014, but the interval includes zero (−0.006 to 0.035). With 22 random channels it does not move (+0.001, −0.016 to 0.018).
+- The trials effect was measured on BNCI2014_001 only. It is compatible with few trials costing LIF on PhysionetMI, but it does not prove that this is the cause there.
 
 ## How it works
 
@@ -67,7 +81,7 @@ Norse currently needs `torch<2.16` because torch 2.16 removed `torch.jit.script`
 
 ## Next
 
-- Find out whether the gap on PhysionetMI comes from few trials or many channels, by subsampling BNCI2014_001.
+- Make the spike-count readout need fewer trials, for example with shrinkage LDA, and test it on held-out data.
 - More datasets and paradigms (4-class MI, P300, SSVEP) through MOABB's cross-session evaluation.
 - Delta-modulation input encoding, so the spatial filter is event driven as well.
 - Export to [NIR](https://github.com/neuromorphs/NIR) so trained networks can run on neuromorphic hardware.
