@@ -16,9 +16,25 @@ BNCI2014_001 (BCI Competition IV 2a), left vs right hand motor imagery, 9 subjec
 
 ![results](results/results.png)
 
-- **CSP+LIF matches CSP+LDA.** The paired difference across the 18 sessions is −0.001 ± 0.027, and a Wilcoxon signed-rank test gives p = 0.49. Here the log-variance step is replaced by LIF neurons, so the readout sees only about 230 binary events per 4-second trial.
+- **CSP+LIF matches CSP+LDA on these 9 subjects.** It did not hold on a larger dataset, see below. The paired difference across the 18 sessions is −0.001 ± 0.027, and a Wilcoxon signed-rank test gives p = 0.49. Here the log-variance step is replaced by LIF neurons, so the readout sees only about 230 binary events per 4-second trial.
 - **The end-to-end SNN is clearly worse** with 72 training trials per fold. It overfits, and in early tests its neurons went silent until a firing-rate penalty was added.
 - Both pipelines still apply a dense spatial filter (45k–90k MACs per trial). Only the step after it is event driven. The SynOps figures come from counting, not from measuring on hardware.
+
+## Second result: 109 people, and the tie breaks
+
+PhysionetMI, left vs right hand motor imagery, 109 subjects, 1 session of about 45 trials, same settings, nothing tuned. The test and how to read it were [written down before any score was seen](docs/protocol-physionet.md).
+
+| Subjects | CSP+LDA | CSP+LIF | Difference (95% CI) | Equivalent within ±0.02? |
+|---|---|---|---|---|
+| **PhysionetMI, all 109** | **0.647** | **0.620** | **−0.027 (−0.046 to −0.008)** | **No (TOST p = 0.76)** |
+| PhysionetMI, without 88, 92, 100, 104 | 0.650 | 0.618 | −0.032 (−0.050 to −0.014) | No (p = 0.89) |
+| BNCI2014_001, 9 | 0.837 | 0.836 | −0.001 (−0.009 to 0.007) | Yes (p = 0.001) |
+
+- **CSP+LIF is worse here.** The interval excludes zero (Wilcoxon p = 0.008). LDA wins in 60 subjects, LIF in 42, and 7 tie.
+- **The gap is wider where there is something to decode:** −0.056 in the 54 subjects where CSP+LDA passes 0.6. That group is picked using one of the two scores, which favours LDA, so take it as a description only.
+- **Why is not known yet.** PhysionetMI has fewer trials per person (45 against 144 per session) and more channels (64 against 22). This run does not separate the two.
+
+Scores are in `results_physionet/`.
 
 ## How it works
 
@@ -43,6 +59,7 @@ uv venv --python 3.12 && uv pip install -e ".[dev]"
 python benchmark.py --subjects 1 2 3   # quick
 python benchmark.py                    # all 9 subjects, ~30 min on a laptop CPU
 python plot.py
+MOABB_DOWNLOAD_PROVIDER=upstream python benchmark_physionet.py   # 109 subjects
 pytest
 ```
 
@@ -50,6 +67,7 @@ Norse currently needs `torch<2.16` because torch 2.16 removed `torch.jit.script`
 
 ## Next
 
+- Find out whether the gap on PhysionetMI comes from few trials or many channels, by subsampling BNCI2014_001.
 - More datasets and paradigms (4-class MI, P300, SSVEP) through MOABB's cross-session evaluation.
 - Delta-modulation input encoding, so the spatial filter is event driven as well.
 - Export to [NIR](https://github.com/neuromorphs/NIR) so trained networks can run on neuromorphic hardware.

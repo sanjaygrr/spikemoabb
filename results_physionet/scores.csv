@@ -1,0 +1,219 @@
+score,time,samples,samples_test,n_classes,subject,session,channels,n_sessions,dataset,pipeline
+0.88,0.11594383,45.0,9.0,2.0,1,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.8,0.17200917,45.0,9.0,2.0,1,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.87,0.091464885,45.0,9.0,2.0,2,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.91,0.10843184,45.0,9.0,2.0,2,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.48,0.09691246,45.0,9.0,2.0,3,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.49,0.13810413,45.0,9.0,2.0,3,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.68,0.11147532,45.0,9.0,2.0,4,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.7,0.13674968,45.0,9.0,2.0,4,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.46,0.17317045,45.0,9.0,2.0,5,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.43,0.24323986,45.0,9.0,2.0,5,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.48,0.083029434,45.0,9.0,2.0,6,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.51,0.12514107,45.0,9.0,2.0,6,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+1.0,0.06044318,45.0,9.0,2.0,7,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.97,0.093285024,45.0,9.0,2.0,7,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.58,0.069766924,45.0,9.0,2.0,8,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.58,0.10630676,45.0,9.0,2.0,8,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.35,0.072106786,45.0,9.0,2.0,9,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.41,0.09642692,45.0,9.0,2.0,9,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.7,0.08314872,45.0,9.0,2.0,10,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.55,0.1000266,45.0,9.0,2.0,10,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.63,0.10433877,45.0,9.0,2.0,11,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.62,0.1275613,45.0,9.0,2.0,11,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.42,0.09876302,45.0,9.0,2.0,12,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.66,0.18969266,45.0,9.0,2.0,12,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.57,0.067721374,45.0,9.0,2.0,13,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.54,0.11182479,45.0,9.0,2.0,13,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.57,0.12645885,45.0,9.0,2.0,14,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.55,0.23610061,45.0,9.0,2.0,14,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.87,0.16062383,45.0,9.0,2.0,15,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.79,0.142879,45.0,9.0,2.0,15,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.51,0.077636905,45.0,9.0,2.0,16,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.52,0.09772858,45.0,9.0,2.0,16,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.57,0.06638574,45.0,9.0,2.0,17,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.62,0.0943141,45.0,9.0,2.0,17,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.49,0.22191489,45.0,9.0,2.0,18,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.37,0.26370654,45.0,9.0,2.0,18,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.56,0.086025186,45.0,9.0,2.0,19,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.6,0.15281972,45.0,9.0,2.0,19,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.62,0.093715236,45.0,9.0,2.0,20,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.51,0.14987192,45.0,9.0,2.0,20,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.66,0.12398354,45.0,9.0,2.0,21,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.64,0.16554703,45.0,9.0,2.0,21,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.84,0.17394184,45.0,9.0,2.0,22,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.6,0.2971504,45.0,9.0,2.0,22,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.6,0.10440293,45.0,9.0,2.0,23,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.65,0.16640726,45.0,9.0,2.0,23,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.66,0.11654858,45.0,9.0,2.0,24,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.67,0.28839263,45.0,9.0,2.0,24,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.52,0.070151344,45.0,9.0,2.0,25,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.58,0.09662021,45.0,9.0,2.0,25,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.75,0.08815471,45.0,9.0,2.0,26,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.69,0.10293364,45.0,9.0,2.0,26,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.48,0.0848599,45.0,9.0,2.0,27,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.44,0.10456637,45.0,9.0,2.0,27,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.41,0.1708199,45.0,9.0,2.0,28,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.2,0.4634404,45.0,9.0,2.0,28,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.97,0.120619245,45.0,9.0,2.0,29,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.99,0.20427862,45.0,9.0,2.0,29,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.45,0.13365167,45.0,9.0,2.0,30,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.5,0.16149716,45.0,9.0,2.0,30,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.89,0.28602234,45.0,9.0,2.0,31,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.89,0.34976164,45.0,9.0,2.0,31,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.98,0.37225133,45.0,9.0,2.0,32,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.96,0.213931,45.0,9.0,2.0,32,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.51,0.06680379,45.0,9.0,2.0,33,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.59,0.090063594,45.0,9.0,2.0,33,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.97,0.13415928,45.0,9.0,2.0,34,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.95,0.28987953,45.0,9.0,2.0,34,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.75,0.21587762,45.0,9.0,2.0,35,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.63,0.3960114,45.0,9.0,2.0,35,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.52,0.08105527,45.0,9.0,2.0,36,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.68,0.11641109,45.0,9.0,2.0,36,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.47,0.19537841,45.0,9.0,2.0,37,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.31,0.7793556,45.0,9.0,2.0,37,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.47,0.12508665,45.0,9.0,2.0,38,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.52,0.20704246,45.0,9.0,2.0,38,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.6,0.09089974,45.0,9.0,2.0,39,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.5,0.12247773,45.0,9.0,2.0,39,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.92,0.09872726,45.0,9.0,2.0,40,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.48,0.13330609,45.0,9.0,2.0,40,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.65,0.1112276,45.0,9.0,2.0,41,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.62,0.15275031,45.0,9.0,2.0,41,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.98,0.156453,45.0,9.0,2.0,42,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.98,0.23264535,45.0,9.0,2.0,42,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.83,0.116753474,45.0,9.0,2.0,43,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.84,0.13729234,45.0,9.0,2.0,43,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.6,0.07059769,45.0,9.0,2.0,44,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.56,0.10962046,45.0,9.0,2.0,44,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.54,0.08034964,45.0,9.0,2.0,45,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.42,0.09807825,45.0,9.0,2.0,45,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.75,0.078211956,45.0,9.0,2.0,46,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.6,0.11017633,45.0,9.0,2.0,46,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.62,0.06948269,45.0,9.0,2.0,47,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.5,0.11595621,45.0,9.0,2.0,47,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.86,0.101193994,45.0,9.0,2.0,48,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.86,0.14773265,45.0,9.0,2.0,48,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.98,0.1350882,45.0,9.0,2.0,49,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.89,0.16028842,45.0,9.0,2.0,49,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.47,0.07115301,45.0,9.0,2.0,50,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.51,0.09933346,45.0,9.0,2.0,50,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.61,0.16360755,45.0,9.0,2.0,51,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.53,0.21116182,45.0,9.0,2.0,51,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.51,0.18573084,45.0,9.0,2.0,52,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.64,0.16579889,45.0,9.0,2.0,52,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.87,0.06740839,45.0,9.0,2.0,53,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.885,0.097672075,45.0,9.0,2.0,53,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.87,0.06681312,45.0,9.0,2.0,54,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.71,0.09095188,45.0,9.0,2.0,54,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.92,0.23258284,45.0,9.0,2.0,55,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.91,0.2548242,45.0,9.0,2.0,55,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.99,0.11296116,45.0,9.0,2.0,56,0,64,1,PhysionetMotorImagery,CSP+LDA
+1.0,0.20997736,45.0,9.0,2.0,56,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.41,0.117497966,45.0,9.0,2.0,57,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.33,0.17142443,45.0,9.0,2.0,57,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.5,0.09351222,45.0,9.0,2.0,58,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.55,0.15558249,45.0,9.0,2.0,58,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.49,0.23431149,45.0,9.0,2.0,59,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.52,0.21331511,45.0,9.0,2.0,59,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.89,0.11213069,45.0,9.0,2.0,60,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.85,0.1369933,45.0,9.0,2.0,60,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.54,0.1512629,45.0,9.0,2.0,61,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.515,0.21992314,45.0,9.0,2.0,61,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.89,0.06502819,45.0,9.0,2.0,62,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.93,0.10325435,45.0,9.0,2.0,62,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.75,0.067886874,45.0,9.0,2.0,63,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.46,0.10322376,45.0,9.0,2.0,63,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.51,0.07779736,45.0,9.0,2.0,64,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.55,0.11519881,45.0,9.0,2.0,64,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.51,0.36334625,45.0,9.0,2.0,65,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.42,0.27994803,45.0,9.0,2.0,65,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.59,0.1293812,45.0,9.0,2.0,66,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.57,0.30296797,45.0,9.0,2.0,66,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.46,0.12220133,45.0,9.0,2.0,67,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.55,0.17595206,45.0,9.0,2.0,67,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.61,0.35935876,45.0,9.0,2.0,68,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.49,0.26019657,45.0,9.0,2.0,68,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.79,0.1602529,45.0,9.0,2.0,69,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.64,0.37517202,45.0,9.0,2.0,69,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.87,0.06585524,45.0,9.0,2.0,70,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.81,0.09095303,45.0,9.0,2.0,70,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.71,0.15557441,45.0,9.0,2.0,71,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.76,0.28065193,45.0,9.0,2.0,71,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.9,0.34414947,45.0,9.0,2.0,72,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.97,0.3058075,45.0,9.0,2.0,72,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.47,0.07919867,45.0,9.0,2.0,73,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.46,0.11613728,45.0,9.0,2.0,73,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.58,0.6802072,45.0,9.0,2.0,74,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.48,0.34825665,45.0,9.0,2.0,74,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.71,0.06388936,45.0,9.0,2.0,75,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.6,0.08993565,45.0,9.0,2.0,75,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.69,0.1166772,45.0,9.0,2.0,76,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.6,0.15410998,45.0,9.0,2.0,76,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.58,0.09738361,45.0,9.0,2.0,77,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.52,0.1714508,45.0,9.0,2.0,77,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.44,0.08806587,45.0,9.0,2.0,78,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.44,0.13634993,45.0,9.0,2.0,78,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.48,0.08335528,45.0,9.0,2.0,79,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.47,0.09753026,45.0,9.0,2.0,79,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.5,0.0637692,45.0,9.0,2.0,80,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.53,0.09063457,45.0,9.0,2.0,80,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.8,0.11959884,45.0,9.0,2.0,81,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.68,0.23585545,45.0,9.0,2.0,81,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.71,0.2426514,45.0,9.0,2.0,82,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.58,0.27672625,45.0,9.0,2.0,82,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.62,0.08130981,45.0,9.0,2.0,83,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.62,0.11628025,45.0,9.0,2.0,83,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.57,0.09002754,45.0,9.0,2.0,84,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.59,0.115882725,45.0,9.0,2.0,84,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.78,0.13412507,45.0,9.0,2.0,85,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.89,0.3647883,45.0,9.0,2.0,85,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.59,0.07745523,45.0,9.0,2.0,86,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.59,0.124826506,45.0,9.0,2.0,86,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.4,0.079558186,45.0,9.0,2.0,87,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.45,0.110404626,45.0,9.0,2.0,87,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.45222223,0.21030287,57.0,11.0,2.0,88,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.51111114,0.21407919,57.0,11.0,2.0,88,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.69,0.0803378,45.0,9.0,2.0,89,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.5,0.11661952,45.0,9.0,2.0,89,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.56,0.1152674,45.0,9.0,2.0,90,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.48,0.2173597,45.0,9.0,2.0,90,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.56,0.06695728,45.0,9.0,2.0,91,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.48,0.08862781,45.0,9.0,2.0,91,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.66555554,0.09309504,57.0,11.0,2.0,92,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.78333336,0.120623015,57.0,11.0,2.0,92,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.87,0.2274712,45.0,9.0,2.0,93,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.94,0.7320782,45.0,9.0,2.0,93,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.95,0.12289633,45.0,9.0,2.0,94,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.99,0.19537486,45.0,9.0,2.0,94,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.49,0.2559315,45.0,9.0,2.0,95,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.37,0.1897338,45.0,9.0,2.0,95,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.54,0.1960165,45.0,9.0,2.0,96,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.58,0.24889243,45.0,9.0,2.0,96,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.7,0.09123467,45.0,9.0,2.0,97,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.81,0.13990541,45.0,9.0,2.0,97,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.6,0.07894207,45.0,9.0,2.0,98,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.5,0.13089705,45.0,9.0,2.0,98,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.36,0.1554983,45.0,9.0,2.0,99,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.53,0.2284752,45.0,9.0,2.0,99,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.42916667,0.24754365,36.0,7.0,2.0,100,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.71458334,0.2436531,36.0,7.0,2.0,100,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.51,0.18264875,45.0,9.0,2.0,101,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.405,0.20184633,45.0,9.0,2.0,101,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.74,0.0750088,45.0,9.0,2.0,102,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.55,0.09142738,45.0,9.0,2.0,102,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.66,0.14250432,45.0,9.0,2.0,103,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.56,0.14832973,45.0,9.0,2.0,103,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.705,0.16537309,43.0,8.0,2.0,104,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.6725,0.21903245,43.0,8.0,2.0,104,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.65,0.15004435,45.0,9.0,2.0,105,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.61,0.16811708,45.0,9.0,2.0,105,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.57,0.24619052,45.0,9.0,2.0,106,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.49,0.46231344,45.0,9.0,2.0,106,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.41,0.3600431,45.0,9.0,2.0,107,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.4,0.20318803,45.0,9.0,2.0,107,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.84,0.069715664,45.0,9.0,2.0,108,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.76,0.10131739,45.0,9.0,2.0,108,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
+0.43,0.10704192,45.0,9.0,2.0,109,0,64,1,PhysionetMotorImagery,CSP+LDA
+0.455,0.3143922,45.0,9.0,2.0,109,0,64,1,PhysionetMotorImagery,CSP+LIF (SNN)
