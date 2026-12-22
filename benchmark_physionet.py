@@ -1,6 +1,7 @@
 """CSP+LDA vs CSP+LIF on PhysionetMI, following docs/protocol-physionet.md.
 
-Usage: python benchmark_physionet.py [--subjects 1 2]
+Usage: MOABB_DOWNLOAD_PROVIDER=upstream python benchmark_physionet.py [--subjects 1 2]
+       python benchmark_physionet.py --merge DIR1 DIR2   (join runs over different subjects)
 """
 
 import argparse
@@ -40,19 +41,24 @@ def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--subjects", type=int, nargs="*")
     ap.add_argument("--out", default="results_physionet")
+    ap.add_argument("--merge", nargs="*")
     args = ap.parse_args()
     torch.set_num_threads(1)
     moabb.set_log_level("warning")
     out = Path(args.out)
     out.mkdir(exist_ok=True)
 
-    ds = PhysionetMI(subjects=args.subjects) if args.subjects else PhysionetMI()
-    ds.feet_runs = []  # not used by left vs right; halves the download
-    ev = WithinSessionEvaluation(
-        paradigm=LeftRightImagery(resample=RESAMPLE_HZ), datasets=[ds], overwrite=True, random_state=42, hdf5_path=str(out / "moabb")
-    )
-    scores = ev.process({k: v for k, v in pipelines().items() if k in (A, B)})
-    scores["subject"] = scores["subject"].astype(int)
+    if args.merge:
+        scores = pd.concat([pd.read_csv(Path(d) / "scores.csv") for d in args.merge]).sort_values(["subject", "pipeline"])
+        assert not scores.duplicated(["subject", "pipeline"]).any()
+    else:
+        ds = PhysionetMI(subjects=args.subjects) if args.subjects else PhysionetMI()
+        ds.feet_runs = []  # not used by left vs right; halves the download
+        ev = WithinSessionEvaluation(
+            paradigm=LeftRightImagery(resample=RESAMPLE_HZ), datasets=[ds], overwrite=True, random_state=42, hdf5_path=str(out / "moabb")
+        )
+        scores = ev.process({k: v for k, v in pipelines().items() if k in (A, B)})
+        scores["subject"] = scores["subject"].astype(int)
     scores.to_csv(out / "scores.csv", index=False)
 
     good = scores[scores.pipeline == A].groupby("subject")["score"].mean()
