@@ -28,8 +28,10 @@ PhysionetMI, left vs right hand motor imagery, 109 subjects, 1 session of about 
 |---|---|---|---|---|
 | **PhysionetMI, all 109** | **0.647** | **0.620** | **−0.027 (−0.046 to −0.008)** | **No (TOST p = 0.76)** |
 | PhysionetMI, without 88, 92, 100, 104 | 0.650 | 0.618 | −0.032 (−0.050 to −0.014) | No (p = 0.89) |
-| BNCI2014_001, 9 | 0.837 | 0.836 | −0.001 (−0.009 to 0.007) | Yes (p = 0.001) |
+| BNCI2014_001, 9 | 0.837 | 0.836 | −0.001 (−0.011 to 0.009) | Yes, but post hoc (p = 0.001) |
 
+- **The ±0.02 margin was planned for PhysionetMI only.** It was written down after the BNCI2014_001 scores were known, so the match on those 9 subjects is post hoc.
+- The BNCI2014_001 interval is a t interval, because a percentile bootstrap is too narrow with 9 subjects (it gave −0.009 to 0.007). The other two rows are bootstrap intervals.
 - **CSP+LIF is worse here.** The interval excludes zero (Wilcoxon p = 0.008). LDA wins in 60 subjects, LIF in 42, and 7 tie.
 - **The gap is wider where there is something to decode:** −0.056 in the 54 subjects where CSP+LDA passes 0.6. That group is picked using one of the two scores, which favours LDA, so take it as a description only.
 Scores are in `results_physionet/`.
