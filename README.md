@@ -31,7 +31,7 @@ PhysionetMI, left vs right hand motor imagery, 109 subjects, 1 session of about 
 | BNCI2014_001, 9 | 0.837 | 0.836 | −0.001 (−0.011 to 0.009) | Yes, but post hoc (p = 0.001) |
 
 - **The ±0.02 margin was planned for PhysionetMI only.** It was written down after the BNCI2014_001 scores were known, so the match on those 9 subjects is post hoc.
-- The BNCI2014_001 interval is a t interval, because a percentile bootstrap is too narrow with 9 subjects (it gave −0.009 to 0.007). The other two rows are bootstrap intervals.
+- The BNCI2014_001 interval is a t interval, because a percentile bootstrap is too narrow with 9 subjects (it gave −0.009 to 0.007). The other two rows are bootstrap intervals. The interval that goes with the TOST is the 90% one, −0.009 to 0.007 with the t distribution.
 - **CSP+LIF is worse here.** The interval excludes zero (Wilcoxon p = 0.008). LDA wins in 60 subjects, LIF in 42, and 7 tie.
 - **The gap is wider where there is something to decode:** −0.056 in the 54 subjects where CSP+LDA passes 0.6. That group is picked using one of the two scores, which favours LDA, so take it as a description only.
 Scores are in `results_physionet/`.
