@@ -33,6 +33,7 @@ PhysionetMI, left vs right hand motor imagery, 109 subjects, 1 session of about 
 - **The ±0.02 margin was planned for PhysionetMI only.** It was written down after the BNCI2014_001 scores were known, so the match on those 9 subjects is post hoc.
 - The BNCI2014_001 interval is a t interval, because a percentile bootstrap is too narrow with 9 subjects (it gave −0.009 to 0.007). The other two rows are bootstrap intervals.
 - **CSP+LIF is worse here.** The interval excludes zero (Wilcoxon p = 0.008). LDA wins in 60 subjects, LIF in 42, and 7 tie.
+- **Part of that gap depends on an arbitrary sign.** CSP filters can be flipped without changing LDA, but LIF neurons only fire on one side. Over 16 random sign choices the mean LIF AUC goes from 0.616 to 0.633, below LDA (0.647) every time, though in 4 of them the interval includes zero. Summing ON and OFF neurons removes the dependence, but the gain over the original LIF is not conclusive: +0.009 (95% CI −0.001 to 0.020). Protocol in `docs/protocol-csp-sign.md`, script in `csp_sign.py`. Thanks to @neowalter for pointing it out in #4.
 - **The gap is wider where there is something to decode:** −0.056 in the 54 subjects where CSP+LDA passes 0.6. That group is picked using one of the two scores, which favours LDA, so take it as a description only.
 Scores are in `results_physionet/`.
 
